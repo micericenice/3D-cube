@@ -15,3 +15,8 @@ env/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Python packaging
+build/
+dist/
+*.egg-info/

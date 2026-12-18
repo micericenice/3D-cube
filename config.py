@@ -1,0 +1,22 @@
+# display settings
+SCREEN_WIDTH = 65
+SCREEN_HEIGHT = 45
+HUD_HEIGHT = 12
+
+# frame rate
+FPS = 30
+FRAME_TIME = 1 / FPS
+
+# camera settings
+FOCAL_LENGTH = 40
+CAMERA_DISTANCE = 5
+
+# rotation settings
+ROTATION_SPEED_X = 0.9
+ROTATION_SPEED_Y = 1.5
+ROTATION_SPEED_Z = 0.6
+
+# rotation speed limits
+MIN_ROTATION_SPEED = 0.0
+MAX_ROTATION_SPEED = 5.0
+ROTATION_SPEED_STEP = 0.1

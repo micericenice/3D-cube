@@ -1,14 +1,40 @@
 import math
 
+def rotate_x(vertex, angle):
+    x, y, z = vertex
+
+    c = math.cos(angle)
+    s = math.sin(angle)
+
+    return (
+        x,
+        y * c - z * s,
+        y * s + z * c
+    )
+
+
 def rotate_y(vertex, angle):
 
     x, y, z = vertex
 
-    cos_angle = math.cos(angle)
-    sin_angle = math.sin(angle)
+    c = math.cos(angle)
+    s = math.sin(angle)
 
-    new_x = x * cos_angle + z * sin_angle
-    new_y = y
-    new_z = -x * sin_angle + z * cos_angle
+    return (
+        x * c + z * s,
+        y,
+        -x * s + z * c
+    )
 
-    return(new_x, new_y, new_z)
+def rotate_z(vertex, angle):
+
+    x, y, z = vertex
+
+    c = math.cos(angle)
+    s = math.sin(angle)
+
+    return (
+        x * c - y * s,
+        x * s + y * c,
+        z
+    )

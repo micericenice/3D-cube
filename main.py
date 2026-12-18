@@ -185,7 +185,7 @@ while True:
         x1, y1, depth1 = vertex1
         x2, y2, depth2 = vertex2
 
-        average_dgit statusepth = (depth1 + depth2) / 2
+        average_depth = (depth1 + depth2) / 2
 
         character = get_depth_character(average_depth)
 

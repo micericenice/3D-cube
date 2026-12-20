@@ -44,15 +44,22 @@ a spinning cube rendering tool developed in python to wireframe a 3D object in r
    git clone https://github.com/micericenice/3D-cube.git
    cd 3D-cube
    ```
-   
-   install the project:
-   ```bash
-   python -m pip install .
+
+   create virtual environment:
+    ```bash
+   python -m venv .venv
    ```
 
-2. run the program:
+   install the project:
    ```bash
-    terminal-cube
+   .\.venv\Scripts\python.exe -m pip install .
+   ```
+
+   
+
+3. run the program:
+   ```bash
+   .\.venv\Scripts\terminal-cube.exe
    ```
 
 

@@ -54,5 +54,13 @@ a spinning cube rendering tool developed in python to wireframe a 3D object in r
    ```bash
     terminal-cube
    ```
-   
+
+
+## alt installation:
+download `terminal-cube.exe` from the
+[GitHub Releases](https://github.com/micericenice/3D-cube/releases).
+
+run the program directly in your terminal
+no python installation required
+
 thats pretty much it

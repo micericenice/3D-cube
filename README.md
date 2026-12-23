@@ -1,6 +1,8 @@
 # 3D cube
 
 a spinning cube rendering tool developed in python to wireframe a 3D object in real time
+<img width="494" height="844" alt="image" src="https://github.com/user-attachments/assets/d7e8f5d5-d523-4987-8169-0d1886968aaf" />
+
 
 ## features
 
